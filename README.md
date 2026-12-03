@@ -1,4 +1,4 @@
-# Claude Roblox Skills
+# Claude Roblox Blender Skill (UIverse)
 
 Free Claude skills for Roblox creators. Install a skill, give Claude your reference image, and it does the work in your own
 Blender and Roblox Studio. Every image below that shows a result is a real render of a model made with the skill.
@@ -43,17 +43,17 @@ Questions, showcase and help: **[join the UIverse Discord](https://discord.com/i
 Windows (PowerShell):
 
 ```powershell
-git clone https://github.com/uiverse-dev/claude-roblox-skills.git
+git clone https://github.com/uiverse-dev/claude-roblox-blender-skill-uiverse.git
 New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
-Copy-Item -Recurse -Force claude-roblox-skills\skills\* "$HOME\.claude\skills\"
+Copy-Item -Recurse -Force claude-roblox-blender-skill-uiverse\skills\* "$HOME\.claude\skills\"
 ```
 
 macOS / Linux:
 
 ```bash
-git clone https://github.com/uiverse-dev/claude-roblox-skills.git
+git clone https://github.com/uiverse-dev/claude-roblox-blender-skill-uiverse.git
 mkdir -p ~/.claude/skills
-cp -r claude-roblox-skills/skills/* ~/.claude/skills/
+cp -r claude-roblox-blender-skill-uiverse/skills/* ~/.claude/skills/
 ```
 
 Then tell the skill where Hunyuan3D is. Either install it at `E:\AI\Hunyuan3D2_WinPortable`, or set the `HY3D_ROOT`
