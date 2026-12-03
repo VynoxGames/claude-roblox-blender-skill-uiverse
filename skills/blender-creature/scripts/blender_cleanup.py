@@ -1,12 +1,11 @@
 # Runs INSIDE Blender (via the MCP execute tool or blsend.py). Set these before exec:
-#   GLB = r"...glb"   NAME = "Turtle"   HEIGHT = 6.0 (studs/BU)   TRIS = 9000 (0 = no decimate)   FLIP = False   MIN_ISLAND = 0.25
+#   GLB = r"...glb"   NAME = "Turtle"   HEIGHT = 6.0 (studs/BU)   TRIS = 9000   FLIP = False
 # Imports the Hunyuan3D mesh into its own collection, faces it to -Y, sits it on the floor,
 # scales it, cleans + decimates for Roblox, smooth shades it and adds a clay preview material.
 import bpy, bmesh, math, mathutils
 g = globals()
 GLB = g["GLB"]; NAME = g.get("NAME", "Model"); HEIGHT = g.get("HEIGHT", 6.0)
 TRIS = g.get("TRIS", 15000); FLIP = g.get("FLIP", False); OFFSET_X = g.get("OFFSET_X", 0.0)
-MIN_ISLAND = g.get("MIN_ISLAND", 0.25)   # TRIS = 0 keeps full detail (use that when you will make parts + low poly after)
 col = bpy.data.collections.get("COL_" + NAME) or bpy.data.collections.new("COL_" + NAME)
 if col.name not in bpy.context.scene.collection.children: bpy.context.scene.collection.children.link(col)
 for o in list(col.objects): bpy.data.objects.remove(o, do_unlink=True)
@@ -40,21 +39,6 @@ if (pos > neg) != FLIP: me.transform(mathutils.Matrix.Rotation(math.pi, 4, "Z"))
 bm = bmesh.new(); bm.from_mesh(me)
 bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-5)
 bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
-# --- floaters: drop loose islands smaller than MIN_ISLAND of the biggest one (AI meshes often have a stray chip)
-bm.verts.ensure_lookup_table(); seen = set(); islands = []
-for v0 in bm.verts:
-    if v0.index in seen: continue
-    st = [v0]; isl = []; seen.add(v0.index)
-    while st:
-        x = st.pop(); isl.append(x)
-        for e in x.link_edges:
-            o = e.other_vert(x)
-            if o.index not in seen: seen.add(o.index); st.append(o)
-    islands.append(isl)
-islands.sort(key=len, reverse=True)
-drop = [v0 for isl in islands[1:] if len(isl) < MIN_ISLAND * len(islands[0]) for v0 in isl]
-if drop: bmesh.ops.delete(bm, geom=drop, context="VERTS")
-print(f"islands {[len(i) for i in islands[:5]]}, removed {len(drop)} floater verts")
 bm.to_mesh(me); bm.free()
 # --- scale + floor + centre
 v = [p.co for p in me.vertices]
@@ -66,7 +50,7 @@ me.transform(mathutils.Matrix.Scale(s, 4))
 ob.location = (OFFSET_X, 0, 0)
 # --- decimate to Roblox budget
 tris = sum(len(p.vertices) - 2 for p in me.polygons)
-if TRIS and tris > TRIS:
+if tris > TRIS:
     d = ob.modifiers.new("Decimate", "DECIMATE"); d.ratio = TRIS / tris
     bpy.ops.object.select_all(action="DESELECT"); ob.select_set(True); bpy.context.view_layer.objects.active = ob
     bpy.ops.object.modifier_apply(modifier=d.name)
