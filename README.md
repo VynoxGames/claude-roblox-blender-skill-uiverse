@@ -6,9 +6,13 @@ Blender and Roblox Studio. Every image below that shows a result is a real rende
 ![Reference sheet to Roblox model](docs/img/banner.jpg)
 <sub>Banner artwork. The real results are shown below.</sub>
 
-| Skill | What it makes |
-|---|---|
-| [`blender-3d-uiverse`](skills/blender-3d-uiverse/SKILL.md) | A reference image of a character, creature, pet or prop becomes a clean, low-poly Roblox model split into colourable parts (body, eyes, teeth, tongue, nose, claws…). You get one FBX ready for Roblox Studio. |
+| Skill | What it makes | Video |
+|---|---|---|
+| [`blender-3d-uiverse`](skills/blender-3d-uiverse/SKILL.md) | A reference image of a character, creature, pet or prop becomes a clean, low-poly Roblox model split into colourable parts (body, eyes, teeth, tongue, nose, claws…). You get one FBX ready for Roblox Studio. | [How to Make GOOD Roblox Models With AI (Claude Opus 5.5)](https://youtu.be/eLCYdZWx4oY) |
+
+[![Watch the video](https://img.youtube.com/vi/eLCYdZWx4oY/hqdefault.jpg)](https://youtu.be/eLCYdZWx4oY)
+
+Questions, showcase and help: **[join the UIverse Discord](https://discord.com/invite/FtJFz6UGQX)**.
 
 ![Real result: AI shape before, finished Roblox model after](docs/img/before_after.jpg)
 
@@ -136,6 +140,9 @@ install Hunyuan3D-2 yourself and point `HY3D_ROOT` at it.
 
 **Can I use this for my own games and videos?** Yes, MIT license. A credit or a link back is appreciated.
 
+**Where do I get help?** Ask in the [UIverse Discord](https://discord.com/invite/FtJFz6UGQX), or watch the
+[video walkthrough](https://youtu.be/eLCYdZWx4oY).
+
 ## Credits
 
 - Image-to-3D: [Hunyuan3D-2](https://github.com/Tencent/Hunyuan3D-2) by Tencent (Tencent Hunyuan Community License; check it before commercial use)
@@ -145,5 +152,9 @@ install Hunyuan3D-2 yourself and point `HY3D_ROOT` at it.
 ## Author
 
 Made by **UIverse** with Claude.
+YouTube: [How to Make GOOD Roblox Models With AI (Claude Opus 5.5)](https://youtu.be/eLCYdZWx4oY) ·
+Discord: [UIverse](https://discord.com/invite/FtJFz6UGQX)
+
+Post what you make in the Discord showcase channel!
 
 License: [MIT](LICENSE)
