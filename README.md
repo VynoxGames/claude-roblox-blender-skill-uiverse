@@ -8,9 +8,9 @@ Blender and Roblox Studio. Every image below that shows a result is a real rende
 
 | Skill | What it makes | Video |
 |---|---|---|
-| [`blender-3d-uiverse`](skills/blender-3d-uiverse/SKILL.md) | A reference image of a character, creature, pet or prop becomes a clean, low-poly Roblox model split into colourable parts (body, eyes, teeth, tongue, nose, claws…). You get one FBX ready for Roblox Studio. | [How to Make GOOD Roblox Models With AI (Claude Opus 5.5)](https://youtu.be/eLCYdZWx4oY) |
+| [`blender-3d-uiverse`](skills/blender-3d-uiverse/SKILL.md) | A reference image of a character, creature, pet or prop becomes a clean, low-poly Roblox model split into colourable parts (body, eyes, teeth, tongue, nose, claws…). You get one FBX ready for Roblox Studio. | [Blender to Roblox Studio (YouTube Short)](https://youtube.com/shorts/sj1EwVDSpn8) |
 
-[![Watch the video](https://img.youtube.com/vi/eLCYdZWx4oY/hqdefault.jpg)](https://youtu.be/eLCYdZWx4oY)
+[![Watch the video](https://img.youtube.com/vi/sj1EwVDSpn8/hqdefault.jpg)](https://youtube.com/shorts/sj1EwVDSpn8)
 
 Questions, showcase and help: **[join the UIverse Discord](https://discord.com/invite/FtJFz6UGQX)**.
 
@@ -141,7 +141,7 @@ install Hunyuan3D-2 yourself and point `HY3D_ROOT` at it.
 **Can I use this for my own games and videos?** Yes, MIT license. A credit or a link back is appreciated.
 
 **Where do I get help?** Ask in the [UIverse Discord](https://discord.com/invite/FtJFz6UGQX), or watch the
-[video walkthrough](https://youtu.be/eLCYdZWx4oY).
+[video demo](https://youtube.com/shorts/sj1EwVDSpn8).
 
 ## Credits
 
@@ -152,7 +152,7 @@ install Hunyuan3D-2 yourself and point `HY3D_ROOT` at it.
 ## Author
 
 Made by **UIverse** with Claude.
-YouTube: [How to Make GOOD Roblox Models With AI (Claude Opus 5.5)](https://youtu.be/eLCYdZWx4oY) ·
+YouTube: [Blender to Roblox Studio (YouTube Short)](https://youtube.com/shorts/sj1EwVDSpn8) ·
 Discord: [UIverse](https://discord.com/invite/FtJFz6UGQX)
 
 Post what you make in the Discord showcase channel!
